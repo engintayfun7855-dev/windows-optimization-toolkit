@@ -1,0 +1,21 @@
+{
+  "name": "aggressive",
+  "description": "More aggressive cleanup and app removal. Test before daily use.",
+  "modules": [
+    "restore-point",
+    "privacy",
+    "services",
+    "cleanup",
+    "performance",
+    "gaming",
+    "network",
+    "apps"
+  ],
+  "options": {
+    "removeApps": true,
+    "ultimatePerformance": true,
+    "disableVisualEffects": true,
+    "disableGameDVR": true,
+    "enableGameMode": true
+  }
+}

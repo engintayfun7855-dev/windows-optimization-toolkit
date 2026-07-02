@@ -1,0 +1,20 @@
+{
+  "name": "standard",
+  "description": "Safe baseline for most Windows 10/11 systems.",
+  "modules": [
+    "restore-point",
+    "privacy",
+    "services",
+    "cleanup",
+    "performance",
+    "gaming",
+    "network"
+  ],
+  "options": {
+    "removeApps": false,
+    "ultimatePerformance": false,
+    "disableVisualEffects": true,
+    "disableGameDVR": true,
+    "enableGameMode": true
+  }
+}
